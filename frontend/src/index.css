@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #A69CAC;
+    --color-secondary: #FA9F42;
+    --color-background: #39393A;
+
+    --font-display: "IBM Plex Mono", monospace;
+}
